@@ -1,0 +1,122 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  color: #222;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #004d40;
+}
+.navbar-brand, .nav-link {
+  color: white !important;
+  font-weight: 500;
+}
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Carousel */
+.carousel {
+  margin-top: 80px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  background-color: #e0f7fa;
+  padding: 20px 0;
+}
+.carousel-item img {
+  max-width: 80%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Dashboard Cards */
+.dash-card {
+  background: white;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+.dash-card:hover {
+  box-shadow: 0 0 20px rgba(0, 200, 255, 0.4);
+  transform: scale(1.03);
+}
+
+/* Form */
+form {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Suggestions Box */
+.suggestion-box {
+  background: #fff;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  display: none;
+  margin-top: 5px;
+  font-size: 14px;
+  z-index: 10;
+  cursor: pointer;
+}
+
+/* Registration Success popup */
+.success-popup {
+  position: fixed;
+  top: 85px;
+  right: 30px;
+  background: #4caf50;
+  padding: 15px 20px;
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  display: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+/* Apply Popup */
+.apply-popup {
+  position: fixed;
+  top: 140px;
+  right: 30px;
+  background: #7e57c2;
+  padding: 15px 20px;
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  display: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+/* Cards */
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-7px);
+}
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Footer */
+footer {
+  background-color: #004d40;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+}
